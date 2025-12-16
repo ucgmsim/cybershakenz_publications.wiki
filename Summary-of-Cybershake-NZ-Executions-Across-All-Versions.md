@@ -46,5 +46,5 @@
 | v24.8  | Nov-2024 | 478         | SC, V       | Whole NZ          | 2.03      | B     | 20.3 | 5.4.2    | 200m          | 0.5Hz        | 0.005s      | NeSI  | 0.7M       | See Note 6 |
 | v24.9  | Nov-2024 | 8           | Sub         | Whole NZ          | 2.03      | B     | 20.3 | 5.4.2    | 200m          | 0.5Hz        | 0.005s      | NeSI  | 0.6M       | See Note 7 |
 | v25.6  | Jun-2025 | 486         | SC, Sub, V  | Whole NZ          | 2.03      | B     | 20.3 | 5.4.2    | 200m          | 0.5Hz        | 0.005s      | NeSI  | 4.7M       | See Note 8 |
-| v25.11 | Nov-2025 | 21          | SC, Sub     | South Island NZ   | 2.06      | B     | 20.3 | 5.4.2    | 100m          | 1Hz          | 0.005s      | NeSI  | --         | See Note 9 |
-| v25.12 | Dec-202 | 21          | SC           | South Island NZ   | 2.06      | B     | 20.3 | 5.4.2    | 100m          | 1Hz          | 0.005s      | ESNZ  | --         | See Note 9 |
+| v25.11 | Nov-2025 | 21          | SC, Sub     | South Island NZ   | 2.06      | B     | 20.3 | 5.4.2    | 100m          | 1Hz          | 0.005s      | NeSI  | 5M         | See Note 9 |
+| v25.12 | Dec-202 | 21          | SC           | South Island NZ   | 2.06      | B     | 20.3 | 5.4.2    | 100m          | 1Hz          | 0.005s      | ESNZ  | 5M         | See Note 9 |
