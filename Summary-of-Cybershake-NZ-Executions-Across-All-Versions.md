@@ -1,5 +1,3 @@
-# Summary of Cybershake NZ Executions Across All Versions
-
 ## Table Notes
 1. **Source Types**  
    - (SC): Shallow Crustal  
